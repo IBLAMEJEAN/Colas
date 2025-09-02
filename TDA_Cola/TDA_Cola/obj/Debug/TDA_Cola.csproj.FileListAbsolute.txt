@@ -1,0 +1,10 @@
+C:\Users\Develop2024-i3\source\repos\TDA_Cola\TDA_Cola\bin\Debug\TDA_Cola.exe.config
+C:\Users\Develop2024-i3\source\repos\TDA_Cola\TDA_Cola\bin\Debug\TDA_Cola.exe
+C:\Users\Develop2024-i3\source\repos\TDA_Cola\TDA_Cola\bin\Debug\TDA_Cola.pdb
+C:\Users\Develop2024-i3\source\repos\TDA_Cola\TDA_Cola\obj\Debug\TDA_Cola.csproj.AssemblyReference.cache
+C:\Users\Develop2024-i3\source\repos\TDA_Cola\TDA_Cola\obj\Debug\TDA_Cola.Form1.resources
+C:\Users\Develop2024-i3\source\repos\TDA_Cola\TDA_Cola\obj\Debug\TDA_Cola.Properties.Resources.resources
+C:\Users\Develop2024-i3\source\repos\TDA_Cola\TDA_Cola\obj\Debug\TDA_Cola.csproj.GenerateResource.cache
+C:\Users\Develop2024-i3\source\repos\TDA_Cola\TDA_Cola\obj\Debug\TDA_Cola.csproj.CoreCompileInputs.cache
+C:\Users\Develop2024-i3\source\repos\TDA_Cola\TDA_Cola\obj\Debug\TDA_Cola.exe
+C:\Users\Develop2024-i3\source\repos\TDA_Cola\TDA_Cola\obj\Debug\TDA_Cola.pdb
